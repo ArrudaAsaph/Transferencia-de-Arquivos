@@ -1,11 +1,11 @@
 import socket
 
-TCP_HOST = "127.0.0.1"
 TCP_PORT = 5000
 
-UDP_HOST = "127.0.0.1"
 UDP_PORT = 6000
 
+TCP_HOST = "10.24.1.56"
+UDP_HOST = "10.24.1.56"
 
 def cliente_tcp():
     sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
